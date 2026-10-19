@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow">
+<title>ParkRadar: know before you park</title>
+<meta name="description" content="ParkRadar is a free campus parking app from Park Radar LLC in Oxford, Mississippi. It shows which lots have room, where enforcement was just spotted, and when to leave. Coming soon to iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://parkradarapp.com/">
+<meta property="og:title" content="ParkRadar: know before you park">
+<meta property="og:description" content="A free campus parking app: which lots have room, where enforcement was just spotted, and when to leave. Coming soon to iPhone.">
+<meta property="og:image" content="https://parkradarapp.com/icon-512.png">
+<meta name="theme-color" content="#13274A">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>try{var t=localStorage.getItem("pr.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#f4f6fa;--surface:#fff;--ink:#0f1b2e;--muted:#56657b;--line:#dce2ea;--navy:#13274a;--red:#d62839;--link:#14407f;--note:#eef3fb}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#09111e;--surface:#101b2c;--ink:#e8edf5;--muted:#99a7bc;--line:#233249;--link:#8fb3ff;--note:#162337;--red:#ff6b7a}}
+:root[data-theme="dark"]{--bg:#09111e;--surface:#101b2c;--ink:#e8edf5;--muted:#99a7bc;--line:#233249;--link:#8fb3ff;--note:#162337;--red:#ff6b7a}
+:root[data-theme="light"]{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:1rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#0f1b2e;padding:8px 12px;border-radius:8px;z-index:10}
+.skip:focus{left:8px}
+header{background:var(--navy);color:#fff;padding:18px 20px}
+header .in{max-width:920px;margin:0 auto}
+.wm{font-weight:800;font-size:1.375rem;letter-spacing:-.01em;color:#fff}
+.wm span{color:#ff6b7a}
+.hero{background:var(--navy);color:#fff;padding:20px 20px 56px}
+.hero .in{max-width:920px;margin:0 auto}
+.pill{display:inline-block;font-size:.8125rem;font-weight:700;padding:3px 12px;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff}
+.hero h1{font-size:2.5rem;line-height:1.1;margin:16px 0 12px;letter-spacing:-.02em}
+.hero p{margin:10px 0;max-width:36em;font-size:1.125rem;color:#e6ecf7}
+.hero p.small{font-size:1rem;color:#c3cde0}
+main{flex:1;width:100%}
+.wrap{max-width:920px;margin:0 auto;padding:44px 20px 24px}
+h2{font-size:1.5rem;line-height:1.25;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 20px;max-width:40em}
+section{margin:0 0 48px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px}
+.card h3{font-size:1.0625rem;line-height:1.3;margin:0 0 6px}
+.card p{margin:0;color:var(--ink)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.steps b{display:block;margin-bottom:2px}
+.note{background:var(--note);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:14px 16px;margin:0 0 48px}
+.note p{margin:0}
+.who{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 18px 14px}
+.who p{margin:10px 0 0}
+a{color:var(--link)}
+footer{max-width:920px;width:100%;margin:0 auto;padding:16px 20px 40px;color:var(--muted);font-size:.875rem;border-top:1px solid var(--line)}
+footer a{margin-right:14px;display:inline-block;padding:4px 0}
+:focus-visible{outline:3px solid #2f6be0;outline-offset:2px;border-radius:4px}
+@media (max-width:560px){.hero h1{font-size:2rem}.hero{padding-bottom:40px}.wrap{padding-top:32px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#what">Skip to content</a>
+<header><div class="in"><span class="wm" role="img" aria-label="ParkRadar">Park<span>Radar</span></span></div></header>
+
+<main>
+<div class="hero">
+<div class="in">
+<span class="pill">Coming soon to iPhone</span>
+<h1>Know before you park.</h1>
+<p>ParkRadar is a free parking app that helps people find parking near the University of Mississippi in Oxford. It shows where students just spotted parking enforcement, which lots have room, and when to leave to find a spot.</p>
+<p class="small">We are putting the finishing touches on it, so it is not open to the public yet.</p>
+</div>
+</div>
+
+<div class="wrap">
+<section id="what" aria-labelledby="what-h">
+<h2 id="what-h">What ParkRadar does</h2>
+<p class="sub">Campus parking is a guessing game. ParkRadar replaces the guessing with what other students are seeing right now.</p>
+<div class="grid">
+<div class="card"><h3>See which lots have room</h3><p>Every lot is on the map in its zone color, with how full it is. That comes from live student reports, plus typical weekday patterns when no one has reported yet. See which lots your permit covers.</p></div>
+<div class="card"><h3>Spot enforcement early</h3><p>Students report where parking enforcement was just seen. Reports fade after 15 minutes, and others can confirm "still there" or "it's gone." Save your car and get an alert when enforcement is reported nearby.</p></div>
+<div class="card"><h3>Know when to leave</h3><p>Pick your building and class time, and ParkRadar suggests where to park, when to leave and your chance of finding a spot. Or tap Park me now for the best lot at this moment.</p></div>
+<div class="card"><h3>Walk and drive there</h3><p>Get walking directions from any lot, or from your car, to campus buildings. Open the drive in Apple Maps or Google Maps, and only the lot's location is shared.</p></div>
+<div class="card"><h3>Remember where you parked</h3><p>Save your car's spot with one tap, and set a reminder for your parking time so you are not caught off guard.</p></div>
+<div class="card"><h3>Private by design</h3><p>An account is optional. No ads, no selling your data, and no tracking across other apps or websites. Location is optional and used only while the app is open. You can delete your data from inside the app.</p></div>
+</div>
+</section>
+
+<section aria-labelledby="how-h">
+<h2 id="how-h">How it works</h2>
+<p class="sub">It gets better the more students use it.</p>
+<ol class="steps">
+<li><div><b>Open the map</b>See every lot by zone and how full it is right now, and which ones your permit covers.</div></li>
+<li><div><b>Help the next student</b>After you park or leave, answer one tap: how full was the lot? Reports are public and do not carry your name.</div></li>
+<li><div><b>Plan ahead</b>Before you leave home, use Park me now or the trip planner to choose a lot and a time to leave.</div></li>
+</ol>
+</section>
+
+<div class="note"><p><b>Please do not use ParkRadar while driving.</b> Park first, then check the app. See the <a href="terms.html">Terms of Service</a>.</p></div>
+
+<section aria-labelledby="who-h">
+<h2 id="who-h">Who makes ParkRadar</h2>
+<div class="who">
+<p>ParkRadar is made by <b>Park Radar LLC</b>, an independent startup in Oxford, Mississippi, USA. It is not run by, endorsed by, or affiliated with the University of Mississippi.</p>
+<p>Questions, feedback, or something to report? Email <a href="mailto:parkradar@parkradarapp.com">parkradar@parkradarapp.com</a>. You can also read more on the <a href="about.html">About page</a>, including how to delete your data and the credits for what ParkRadar is built with.</p>
+<p>Your privacy matters to us, so we wrote down exactly what ParkRadar collects, including what our map provider collects on iPhone, in the <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+</section>
+</div>
+</main>
+
+<footer>
+<p style="margin:0 0 10px"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="cookies.html">Cookie Policy</a><a href="refunds.html">Refund Policy</a></p>
+<p style="margin:0">ParkRadar is made by Park Radar LLC and is not affiliated with the University of Mississippi.</p>
+</footer>
+</body>
+</html>
