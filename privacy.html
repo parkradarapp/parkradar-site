@@ -49,22 +49,33 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 <header><div class="in"><a class="wm" href="./">Park<span>Radar</span></a><a class="back" href="./">Back to the app</a></div></header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="date">Last updated October 19, 2026. This applies to the ParkRadar iPhone app and the ParkRadar website.</p>
+<p class="date">Last updated November 16, 2026. This applies to the ParkRadar iPhone app and the ParkRadar website.</p>
 
 <section class="short">
 <h2>The short version</h2>
 <ul>
 <li><b>An account is optional.</b> The first screen leads with a Continue button that lets you use ParkRadar without one, and offers Create an account and Log in below it. By default ParkRadar signs you in anonymously, with no name, email or phone number. If you choose to create an account, ParkRadar keeps your email address and a password (which we cannot read) so you can log in again.</li>
 <li><b>No ads, no selling your data, no tracking you across other apps or websites.</b> ParkRadar has no advertising or analytics tools of its own.</li>
-<li><b>Location is optional.</b> ParkRadar uses it only while the app is open, and only after you allow it. On iPhone, Mapbox's map software says it can also collect location and usage data for its own analytics. See below.</li>
+<li><b>Location is optional.</b> ParkRadar uses it while the app is open, after you allow it. On iPhone you can also turn on <b>Save my car automatically</b>: then, near campus only, ParkRadar notices in the background when you park and saves the spot for you. It is off unless you turn it on, it keeps no location history, and you can turn it off at any time. On iPhone, Mapbox's map software says it can also collect location and usage data for its own analytics. See below.</li>
 <li><b>Reports you post are public.</b> Everyone using ParkRadar can see them. Your car, permit and settings are private.</li>
 <li><b>You can delete your data</b> from inside the app, with the "Delete my data" button in the Me tab. Questions or requests: <a href="mailto:parkradar@parkradarapp.com">parkradar@parkradarapp.com</a>.</li>
 </ul>
 </section>
 
 <h2>What ParkRadar collects, at a glance</h2>
-<p>Each item says what it is, why we collect it, who processes it, how long we keep it and how you delete it. Email addresses and notification tokens are on the list because people ask about them. ParkRadar collects an email address only if you create an account, and it does not collect notification tokens.</p>
+<p>Each item says what it is, why we collect it, who processes it, how long we keep it and how you delete it. Email addresses and notification tokens are on the list because people ask about them. ParkRadar collects an email address only if you create an account, and a notification token only if you allow notifications on iPhone while enforcement alerts are on.</p>
 <div class="glance">
+
+<section class="item">
+<h3>Anonymous lot counts</h3><span class="pill">Collected</span>
+<dl>
+<dt>What</dt><dd>When you pick Apple Maps, Google Maps or Waze from <b>Drive there</b>, ParkRadar adds one to a count of people heading to that lot in that 15-minute period, at most once per lot every half hour. The count holds only the lot, the 15-minute period and the number: not your ID, your location or the time you tapped, so it cannot be traced back to you. If you turn on <b>Save my car automatically</b> (iPhone), ParkRadar also adds one to a count of drivers who went through a lot without parking: a drive that came into the lot, moved slowly and left without anyone getting out. It follows the same rules: only the lot, the 15-minute period and the number.</dd>
+<dt>Why</dt><dd>So everyone can see how many people are heading to a lot or looking for a space in it (the lot's page says, for example, "3 people asked for directions here in the last half hour"), and so predictions can learn how busy lots get. These counts are <b>public</b>.</dd>
+<dt>Processed by</dt><dd>Google Firebase.</dd>
+<dt>How long we keep it</dt><dd>As long as they help predictions. They contain nothing about you.</dd>
+<dt>How to delete it</dt><dd>Because a count does not say who added to it, there is nothing of yours in it to delete, and <b>Delete my data</b> does not change it.</dd>
+</dl>
+</section>
 
 <section class="item">
 <h3>Anonymous ID</h3><span class="pill">Collected</span>
@@ -91,28 +102,40 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 <dl>
 <dt>Why</dt><dd>To show you on the map, work out how far you are from your car, draw a walking route, and place a pin where you are.</dd>
 <dt>Processed by</dt><dd>Your own device. On iPhone, Mapbox's map software says it can also collect location for its own analytics (see "What Mapbox's iPhone software says it collects" below). On the website your position stays in your browser. The one exception: if you tap <b>Estimate from my location</b> in the trip planner or class schedule, your position and the position of a campus lot are sent to Mapbox's directions service to get a driving time. That happens only when you tap, on the website only if you have allowed Mapbox, and ParkRadar does not keep your position afterward.</dd>
-<dt>How long we keep it</dt><dd>We do not keep it. It is used only while the app is open.</dd>
+<dt>How long we keep it</dt><dd>We do not keep it. It is used only while the app is open, unless you turn on Save my car automatically (see "Automatic parking detection"), which uses it in the background near campus and still keeps no history.</dd>
 <dt>How to delete it</dt><dd>There is nothing stored to delete. You can switch location off for ParkRadar in iPhone Settings, or in your browser's site settings.</dd>
+</dl>
+</section>
+
+<section class="item">
+<h3>Automatic parking detection</h3><span class="pill">Only if you turn on Save my car automatically (iPhone)</span>
+<dl>
+<dt>What</dt><dd>With it on, iPhone tells ParkRadar when your phone comes onto campus or leaves. On campus, ParkRadar reads your location and your phone's motion activity (whether iPhone thinks you are driving, walking or still) to notice when you park and walk away, and then saves the spot as your parked car. When you later drive away from that spot, it removes it. Each time, it sends you a notification with Undo.</dd>
+<dt>Why</dt><dd>So your car is saved without tapping anything, and the route back to your car and enforcement alerts near your car just work.</dd>
+<dt>Processed by</dt><dd>Your own iPhone. Only the result leaves it: your saved car (see "Parked-car location") and, when you drive through a lot without parking, one anonymous count for that lot (see "Anonymous lot counts").</dd>
+<dt>How long we keep it</dt><dd>The location readings of a drive stay in your phone's memory for at most 10 minutes and are never saved or sent. ParkRadar reads motion activity from your iPhone and keeps none of it. There is no location history.</dd>
+<dt>How to turn it off</dt><dd>Switch off <b>Save my car automatically</b> in the Me tab, under Settings, or set ParkRadar's location to "While Using the App" or "Never" in iPhone Settings. Your saved car stays until you remove it (see "Parked-car location").</dd>
 </dl>
 </section>
 
 <section class="item">
 <h3>Parked-car location</h3><span class="pill">Collected when you save your car</span>
 <dl>
-<dt>Why</dt><dd>To show where you parked, how far away it is, a route back, enforcement alerts near your car, and parking-time reminders. It is saved as a spot on the campus map, the nearest lot and the time, not as a trail of coordinates. When you save it from your location ("I'm parked here"), the spot is your exact position at that moment, and we also keep how close the phone said the reading was, in meters.</dd>
-<dt>Processed by</dt><dd>Google Firebase, in your private settings that only your anonymous account can read. A copy is also kept on your device.</dd>
+<dt>Why</dt><dd>To show where you parked, how far away it is, a route back, enforcement alerts near your car, and parking-time reminders. It is saved as a spot on the campus map, the nearest lot and the time, not as a trail of coordinates. When you save it from your location ("I'm parked here"), the spot is your exact position at that moment, and we also keep how close the phone said the reading was, in meters. If you turn on Save my car automatically, ParkRadar saves it the same way when it notices you have parked, and removes it when you drive away.</dd>
+<dt>Processed by</dt><dd>Google Firebase, in your private settings that only your anonymous account can read. A copy is also kept on your device. If you allow notifications on iPhone, ParkRadar's server code on Firebase compares each new enforcement report with your saved car and alert distance to decide whether to notify you. It keeps nothing from that check.</dd>
 <dt>How long we keep it</dt><dd>Until you remove the car, save a new spot, reset your settings or delete your data.</dd>
 <dt>How to delete it</dt><dd>Open your saved car and tap the button to remove it, or use <b>Reset my settings</b> or <b>Delete my data</b> in the Me tab.</dd>
 </dl>
 </section>
 
 <section class="item">
-<h3>Notification tokens</h3><span class="pill">Not collected</span>
+<h3>Notification tokens</h3><span class="pill">Collected if you allow notifications</span>
 <dl>
-<dt>Why not</dt><dd>ParkRadar does not send push notifications from a server, so it has no use for a token. Parking-time and "time to leave" reminders are scheduled on your own phone. If that ever changes, we will update this policy first.</dd>
-<dt>Processed by</dt><dd>Your phone's operating system schedules the reminder.</dd>
-<dt>How long we keep it</dt><dd>A reminder stays on your phone until it goes off or you cancel it.</dd>
-<dt>How to delete it</dt><dd>Cancel the reminder in the app, or turn notifications off for ParkRadar in iPhone Settings.</dd>
+<dt>What</dt><dd>Your iPhone's push address from Apple (a "device token"), whether it came from a test build or the App Store app, and when it was last saved. It is kept in a private record that only your anonymous account can read.</dd>
+<dt>Why</dt><dd>So ParkRadar can notify you when someone reports enforcement within your alert distance of your saved car, even when the app is closed. It is saved only while Enforcement alerts are on (the Me tab, under Settings) and iPhone allows ParkRadar's notifications. Notifications are only about a car saved in the last 24 hours. Parking-time and "time to leave" reminders do not use it: they are scheduled on your own phone.</dd>
+<dt>Processed by</dt><dd>Google Firebase stores it, and ParkRadar's server code there (Cloud Functions) uses it when a new enforcement report comes in. Apple's push notification service delivers the notification, so Apple receives the token and the notification's text, for example "At Lot 12, 400 ft from your car".</dd>
+<dt>How long we keep it</dt><dd>Until you turn off Enforcement alerts, turn off ParkRadar's notifications, log out or delete your data. Our server also deletes it if your phone has not refreshed it for 60 days, or if Apple says it no longer works (for example, because you deleted the app).</dd>
+<dt>How to delete it</dt><dd>Turn off <b>Enforcement alerts</b> in the Me tab, under Settings, or use <b>Delete my data</b>. If you turn off ParkRadar's notifications in iPhone Settings instead, the app deletes the token the next time you open it.</dd>
 </dl>
 </section>
 
@@ -128,7 +151,7 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 </section>
 
 </div>
-<p><b>Which services process it.</b> Only these handle your information: Google Firebase (sign-in and the database), Mapbox (the street and satellite maps, and driving times when you ask for one, and on the website only if you allow them), and GitHub (which hosts the website's pages). If you allow the website's font, Google Fonts also sees your IP address. They are described in "Who can see it" below.</p>
+<p><b>Which services process it.</b> Only these handle your information: Google Firebase (sign-in, the database and the server code that sends enforcement notifications), Mapbox (the street and satellite maps, and driving times when you ask for one, and on the website only if you allow them), GitHub (which hosts the website's pages), and Apple, which delivers enforcement notifications to your iPhone if you allow them. If you allow the website's font, Google Fonts also sees your IP address. They are described in "Who can see it" below.</p>
 
 <h2>Who runs ParkRadar</h2>
 <p>ParkRadar is an independent app, made by Park Radar LLC, that helps people find parking at the University of Mississippi. It is not run by, endorsed by, or affiliated with the university. In this policy, "we" means Park Radar LLC, the company that builds and runs ParkRadar. How to reach us is on the <a href="about.html">About page</a>.</p>
@@ -144,7 +167,7 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 <p><b>All of this is visible to everyone using ParkRadar.</b> Please do not enter personal information about private individuals in a closure's description.</p>
 
 <h3>Directions, sharing and no signal</h3>
-<p>The <b>Drive there</b> button opens Apple Maps or Google Maps with a lot's location, but only when you choose one of them, and that company then handles the request under its own privacy policy. ParkRadar passes along the lot's location, not yours. <b>Park me now</b> uses your location only on your device to rank lots, and does not send it to us. <b>Share ParkRadar</b> opens your device's share menu with a link to the site. If you have no signal when you post a report or a "how full" answer, ParkRadar keeps it on your device for up to eight minutes and sends it when you are back online. If it cannot be sent in that time, it is deleted. The team can also post announcements that everyone using ParkRadar can read. They collect nothing from you, and dismissing one is remembered only on your device.</p>
+<p>The <b>Drive there</b> button opens Apple Maps, Google Maps or Waze with a lot's location, but only when you choose one of them, and that company then handles the request under its own privacy policy. ParkRadar passes along the lot's location, not yours. Choosing one also adds one to an anonymous count of people heading to that lot (see "Anonymous lot counts" above). <b>Park me now</b> uses your location only on your device to rank lots, and does not send it to us. <b>Share ParkRadar</b> opens your device's share menu with a link to the site. If you have no signal when you post a report or a "how full" answer, ParkRadar keeps it on your device for up to eight minutes and sends it when you are back online. If it cannot be sent in that time, it is deleted. The team can also post announcements that everyone using ParkRadar can read. They collect nothing from you, and dismissing one is remembered only on your device.</p>
 
 <h3>Reporting and blocking</h3>
 <p>When you tap <b>Report this post</b>, ParkRadar adds your reason and your anonymous ID to that post, where we can see them, and hides the post for you. If you <b>block</b> someone, their anonymous ID is added to a block list in your private settings, which only you can read. Your phone or browser also remembers which posts you reported, so they stay hidden. A reason and ID you add to someone else's post stay on it until the post expires or is removed, even after you delete your data, like a "still there" tap. We use reports to review posts and to decide whether to remove them or block someone.</p>
@@ -156,19 +179,30 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 <p>These are kept in a private record that only your anonymous account can read or change:</p>
 <ul>
 <li>your permit type, and your residential area if you have one;</li>
-<li>your alert distance, and whether pop-up alerts are on;</li>
+<li>your alert distance, and whether enforcement alerts are on;</li>
 <li>your saved car: its spot on the campus map, the lot, when you parked, how accurate your location reading was (if you saved it from your location), and any parking-time reminder.</li>
 </ul>
 
 <h3>Your location</h3>
-<p>ParkRadar uses your location only while it is open, and only if you allow it. On iPhone it asks for "While Using the App" permission the first time you tap something that needs it: the locate button, saving your car at your current location, or "Here" when reporting. On the website your browser asks. ParkRadar uses your location to show where you are on the map, measure how far you are from your car, draw a walking route back to it, and place a pin.</p>
-<p>ParkRadar does not track you in the background and does not keep a location history. Your live position stays on your device. A location is stored only when you choose to use it for something that is saved: saving where you parked (kept in your private settings) or placing a report (public). Even then it is saved as a spot on the campus map, not as a stream of coordinates.</p>
+<p>ParkRadar uses your location only while it is open, and only if you allow it. On iPhone it asks for "While Using the App" permission the first time you tap something that needs it: the locate button, saving your car at your current location, or "Here" when reporting. On the website your browser asks. ParkRadar uses your location to show where you are on the map, measure how far you are from your car, draw a walking route back to it, and place a pin. When the app is closed, ParkRadar uses your location only if you turn on Save my car automatically (below).</p>
+<p>ParkRadar does not keep a location history, and it does not use your location in the background unless you turn on Save my car automatically. Your live position stays on your device. A location is stored only when it is used for something that is saved: where you parked (kept in your private settings, whether you save it or Save my car automatically does) or a report you place (public). Even then it is saved as a spot on the campus map, not as a stream of coordinates.</p>
+
+<h3>Save my car automatically (iPhone, off unless you turn it on)</h3>
+<p>The switch is in the Me tab, under Settings. If you turn it on, ParkRadar first explains what it does, and then iPhone asks you to allow location "Always" and Motion &amp; Fitness. With it on:</p>
+<ul>
+<li>iPhone tells ParkRadar when your phone comes onto campus or leaves. Away from campus, ParkRadar reads no location.</li>
+<li>On campus, ParkRadar reads your location and your phone's motion activity to notice a drive that ends with you walking. It keeps the location readings of a drive in your phone's memory for at most 10 minutes, to find where the car stopped. They are never saved or sent.</li>
+<li>When it sees you park in or beside a campus lot, it saves the spot as your parked car, exactly as "I'm parked here" would, and sends you a notification with Undo.</li>
+<li>When you drive away from your saved car, it removes the car and tells you, with Undo. To know whether you have driven away, it may check the motion activity iPhone has recorded since you parked (iPhone keeps up to seven days of it). It reads only whether you were driving and keeps none of it.</li>
+<li>If you drive through a lot without parking, it adds one to that lot's anonymous count (see "Anonymous lot counts").</li>
+</ul>
+<p>Nothing else is sent. ParkRadar stops watching after 15 minutes without driving and when you leave campus. Turning the switch off, or setting ParkRadar's location to "While Using the App", stops all of it at once.</p>
 
 <h3>Trip planner and reminders</h3>
-<p>The class building, class time, days and drive time you enter in "Plan my trip" stay on your device. If you use <b>Estimate from my location</b> to fill in the drive time, your current position and a campus lot go to Mapbox once to get the answer, and only the number of minutes is kept. Your choice about the "how full was it?" question that appears after you save your car in a lot, and whether the app is light, dark or follows your device, also stay on your device, and nothing is sent unless you tap one of the answers. "Remind me to leave" and parking-time reminders are scheduled on your phone as local notifications. ParkRadar does not send push notifications from a server.</p>
+<p>The class building, class time, days and drive time you enter in "Plan my trip" stay on your device. If you use <b>Estimate from my location</b> to fill in the drive time, your current position and a campus lot go to Mapbox once to get the answer, and only the number of minutes is kept. Your choice about the "how full was it?" question that appears after you save your car in a lot, which vehicle you pick to be shown as on the map, and whether the app is light, dark or follows your device, also stay on your device, and nothing is sent unless you tap one of the answers. "Remind me to leave" and parking-time reminders are scheduled on your phone as local notifications, and do not go through our server. The only notifications our server sends are enforcement alerts near your car (see "Notification tokens" above).</p>
 
 <h3>What Mapbox's iPhone software says it collects</h3>
-<p>The iPhone app uses Mapbox's map software. Mapbox's own privacy declarations for that software (the privacy manifests that come with it) say it can collect <b>precise location, approximate location, an anonymous identifier, how the map is used (product interaction and other usage data), and performance and other diagnostic data</b>, for app functionality and analytics. Mapbox says this is not linked to your identity and is not used to track you. ParkRadar does not receive it and cannot see it. The location part only applies if you have allowed ParkRadar to use your location. You can switch Mapbox's data sharing off at any time: tap the (i) button on the map, then <b>Mapbox Telemetry</b>, then <b>Stop Participating</b>. See the <a href="https://www.mapbox.com/telemetry">Mapbox telemetry page</a> and the <a href="https://www.mapbox.com/legal/privacy">Mapbox privacy policy</a>.</p>
+<p>The iPhone app uses Mapbox's map software. Mapbox's own privacy declarations for that software (the privacy manifests that come with it) say it can collect <b>precise location, approximate location, an anonymous identifier, how the map is used (product interaction and other usage data), and performance and other diagnostic data</b>, for app functionality and analytics. Mapbox says this is not linked to your identity and is not used to track you. ParkRadar does not receive it and cannot see it. The location part only applies if you have allowed ParkRadar to use your location. If you turn on Save my car automatically, which allows location Always, Mapbox's software may also collect location while ParkRadar runs in the background. You can switch Mapbox's data sharing off at any time: tap the (i) button on the map, then <b>Mapbox Telemetry</b>, then <b>Stop Participating</b>. See the <a href="https://www.mapbox.com/telemetry">Mapbox telemetry page</a> and the <a href="https://www.mapbox.com/legal/privacy">Mapbox privacy policy</a>.</p>
 
 <h3>What your device sends automatically</h3>
 <p>Like any app or website, ParkRadar connects to other services to work, and they see your IP address and basic technical information about your device or browser. They are listed below.</p>
@@ -177,7 +211,8 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 <ul>
 <li>to show enforcement reports, road closures and lot availability to everyone;</li>
 <li>to estimate how full a lot will be and when you should leave;</li>
-<li>to remember your permit, car and settings, and to alert you about reports near your car or in your zones while the app is open;</li>
+<li>to remember your permit, car and settings, to alert you about reports near your car or in your zones while the app is open, and, if you allow notifications on iPhone, to notify you about enforcement reported near your car when the app is closed;</li>
+<li>if you turn on Save my car automatically, to save where you parked and clear it when you drive away;</li>
 <li>to keep the service working, fix problems, and limit spam and abuse.</li>
 </ul>
 <p>We do not use it for advertising, we do not build profiles of people, and we do not sell or rent it.</p>
@@ -187,9 +222,10 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 <p><b>Services that run ParkRadar.</b> They process data for us, under their own privacy policies:</p>
 <table>
 <tr><th>Service</th><th>What it does for ParkRadar</th></tr>
-<tr><td><a href="https://firebase.google.com/support/privacy">Google Firebase</a> (<a href="https://policies.google.com/privacy">Google privacy policy</a>)</td><td>Anonymous sign-in, optional email accounts and password resets, and the database that stores reports, lot updates, history and private settings. On the website, Google also serves the Firebase code, and the Archivo font if you allow it.</td></tr>
+<tr><td><a href="https://firebase.google.com/support/privacy">Google Firebase</a> (<a href="https://policies.google.com/privacy">Google privacy policy</a>)</td><td>Anonymous sign-in, optional email accounts and password resets, the database that stores reports, lot updates, history and private settings, and the server code that sends enforcement notifications. On the website, Google also serves the Firebase code, and the Archivo font if you allow it.</td></tr>
 <tr><td><a href="https://www.mapbox.com/legal/privacy">Mapbox</a></td><td>The street and satellite maps. On the website they load only if you allow them in the banner, and without them you see the parking lots on a plain background instead. Mapbox receives map requests and may collect usage and location information about how its maps are used. It also receives your position and a campus lot's position when you tap Estimate from my location, to work out a driving time.</td></tr>
 <tr><td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></td><td>Hosts the ParkRadar website, so it receives page requests.</td></tr>
+<tr><td><a href="https://www.apple.com/legal/privacy/">Apple</a> (push notification service)</td><td>Delivers enforcement notifications to your iPhone if you allow them. It receives your phone's push token and the notification's text.</td></tr>
 </table>
 <p>Because we run the database, we can technically see what is stored in it. We use it only to run and fix ParkRadar. We may share information if the law requires it.</p>
 
@@ -199,15 +235,18 @@ footer{color:var(--muted);font-size:14px;margin-top:40px;border-top:1px solid va
 <li><b>"How full" history</b> is kept so predictions can learn. ParkRadar uses roughly the last eight weeks, but older entries can remain stored until you delete them with "Delete my data" or we remove them.</li>
 <li><b>A block list.</b> If we block someone for breaking the <a href="terms.html">Terms of Service</a>, we keep the anonymous ID or device identifier we blocked on a block list for as long as needed to stop them coming back.</li>
 <li><b>Your private settings and saved car</b> are kept until you reset them, remove the car, or ask us to delete them.</li>
+<li><b>Your phone's push token</b> is kept until you turn off enforcement alerts or notifications, log out or delete your data, and is deleted if your phone has not refreshed it for 60 days.</li>
+<li><b>Save my car automatically</b> keeps the location readings of a drive in your phone's memory for at most 10 minutes. They are never saved or sent.</li>
 <li><b>On your device,</b> data stays until you reset, clear it, or delete the app.</li>
 </ul>
 
 <h2>Your choices</h2>
 <ul>
 <li><b>Location.</b> Change it any time in iPhone Settings, Privacy &amp; Security, Location Services, ParkRadar (or in your browser's site settings). ParkRadar still works without it: you can tap the map instead.</li>
-<li><b>Notifications.</b> Turn them off in iPhone Settings, Notifications, ParkRadar. Reminders are only set when you tap a reminder button.</li>
+<li><b>Save my car automatically.</b> Off unless you turn it on, in the Me tab, under Settings. Turn it off there, or set ParkRadar's location to "While Using the App" in iPhone Settings. Motion &amp; Fitness can be switched off in iPhone Settings, Privacy &amp; Security, Motion &amp; Fitness; automatic saving then pauses.</li>
+<li><b>Notifications.</b> Turn off <b>Enforcement alerts</b> in the Me tab, under Settings, to stop enforcement notifications and delete your phone's push token, or turn all of ParkRadar's notifications off in iPhone Settings, Notifications, ParkRadar. Reminders are only set when you tap a reminder button.</li>
 <li><b>Reset my settings.</b> In the Me tab, this clears your permit, saved car and class schedule.</li>
-<li><b>Delete my data.</b> Also in the Me tab. It removes your reports, your "how full" updates and their history, your private settings and saved car, and your anonymous account (or, if you made one, your account and email address, after you enter your password), and then clears what ParkRadar saved on your device. It cannot be undone. If a delete fails, nothing is cleared and you can try again.</li>
+<li><b>Delete my data.</b> Also in the Me tab. It removes your reports, your "how full" updates and their history, your private settings and saved car, your phone's push token, and your anonymous account (or, if you made one, your account and email address, after you enter your password), and then clears what ParkRadar saved on your device. It cannot be undone. If a delete fails, nothing is cleared and you can try again.</li>
 <li><b>Remove one report.</b> Open a report you posted and tap the button to remove it.</li>
 <li><b>Delete the app or clear the website's data</b> to remove what is stored on your device. On iPhone, the anonymous sign-in can stay in the Keychain after you delete the app, so reinstalling may bring back the same anonymous account and settings.</li>
 <li><b>Ask us.</b> ParkRadar does not know who you are, so we cannot look you up by name. If you want something removed that you cannot remove yourself, email us with what it was and roughly when you posted it, and we will do what we can. A "still there" or "it's gone" tap on someone else's report is stored only with an anonymous ID and goes away with that report. It cannot be removed on its own.</li>
